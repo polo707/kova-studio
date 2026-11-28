@@ -97,7 +97,7 @@ export const Hero = React.memo(function Hero() {
   return (
     <div id="perchero" data-rail-demo className="flex min-h-svh w-full flex-col bg-background pt-14 text-foreground">
       <ClothingRailHero
-        className="my-auto"
+        className="flex flex-1 flex-col justify-center"
         items={PRODUCTS}
         hanger="none"
         eyebrow="NUEVA TEMPORADA · 10 PIEZAS EN PERCHERO"
