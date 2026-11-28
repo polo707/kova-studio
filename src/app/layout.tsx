@@ -9,6 +9,7 @@ const manrope = Manrope({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://kova-studio-mu.vercel.app"),
   title: "KOVA STUDIO · Nueva temporada",
   description: "Básicos de algodón pesado, moldería propia y tiradas cortas. Probá las prendas en el perchero interactivo y comprá con envío en 24–48 h.",
   openGraph: {
@@ -16,6 +17,13 @@ export const metadata: Metadata = {
     description: "Un perchero interactivo, directo en tu tienda. Diez piezas de algodón pesado con envío a todo el país.",
     type: "website",
     locale: "es_UY",
+    siteName: "KOVA STUDIO",
+    url: "/",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "KOVA STUDIO · Nueva temporada",
+    description: "Un perchero interactivo, directo en tu tienda.",
   },
 };
 
