@@ -1,0 +1,106 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* ------------------------------------------------------------------
+   KOVA STUDIO · tokens de estudio editorial luminoso
+   Se definen dos veces a propósito: como variables reales en :root
+   (el perchero las usa en estilos inline con color-mix) y en
+   @theme inline para que Tailwind genere las utilidades.
+------------------------------------------------------------------- */
+:root {
+  --background: #faf9f6;
+  --foreground: #111113;
+  --muted-foreground: #6e6e73;
+  --card: #ffffff;
+  --card-foreground: #111113;
+  --border: #e6e4df;
+  --ring: #111113;
+  --surface: #f3f2ee;
+
+  --color-background: #faf9f6;
+  --color-foreground: #111113;
+  --color-muted-foreground: #6e6e73;
+  --color-card: #ffffff;
+  --color-card-foreground: #111113;
+  --color-border: #e6e4df;
+  --color-ring: #111113;
+  --color-surface: #f3f2ee;
+
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-surface: var(--surface);
+
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  *,
+  ::before,
+  ::after {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    text-size-adjust: 100%;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  html.scroll-locked {
+    overflow: hidden;
+  }
+
+  body {
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: default;
+  }
+
+  [id] {
+    scroll-margin-top: 4.5rem;
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--color-foreground) 14%, transparent);
+  }
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Render diferido de secciones fuera de pantalla: menos trabajo al cargar. */
+@utility defer-render {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
+}
