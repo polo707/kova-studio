@@ -80,7 +80,7 @@ function Turntable({ product }: { product: Product }) {
             className="pointer-events-none absolute inset-0 size-full object-contain [backface-visibility:hidden] [transform:rotateY(180deg)]"
           />
         </div>
-        <span className="pointer-events-none absolute left-4 top-4 rounded-full bg-background/80 px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground backdrop-blur-sm">
+        <span className="pointer-events-none absolute left-4 top-4 rounded-full bg-background/80 px-2.5 py-1 text-[12px] text-muted-foreground backdrop-blur-sm">
           Vista 360°
         </span>
       </div>
@@ -144,7 +144,7 @@ export function QuickView({ product, initialSize, onClose }: { product: Product 
               </ul>
             )}
             <div className="flex flex-col gap-2 border-t border-border pt-5">
-              <span className={`text-[11px] font-medium uppercase tracking-[0.2em] ${missing && !size ? "text-foreground" : "text-muted-foreground"}`}>
+              <span className={`text-[13px] ${missing && !size ? "text-foreground" : "text-muted-foreground"}`}>
                 {missing && !size ? "Elegí tu talle" : "Talle"}
               </span>
               <SizePicker

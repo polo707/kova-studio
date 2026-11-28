@@ -69,7 +69,7 @@ export function CheckoutDialog() {
           </dl>
 
           <fieldset className="flex flex-col gap-2.5">
-            <legend className="mb-2.5 text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground">Medio de pago</legend>
+            <legend className="mb-2.5 text-[13px] text-muted-foreground">Medio de pago</legend>
             {METHODS.map(({ id, label, hint, icon: Icon }) => {
               const selected = method === id;
               return (

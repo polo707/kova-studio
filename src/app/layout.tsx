@@ -27,8 +27,15 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="es" className={manrope.variable}>
+    <html lang="es" className={manrope.variable} suppressHydrationWarning>
       <head>
+        {/* Activa las animaciones de entrada solo si hay JavaScript; sin JS todo se ve igual. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('js-reveal')}catch(e){}",
+          }}
+        />
         <link rel="preconnect" href="https://cdn.21st.dev" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://cdn.21st.dev" />
       </head>

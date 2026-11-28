@@ -104,7 +104,6 @@ export function SiteHeader() {
                   className="flex items-center justify-between border-b border-border py-3.5 text-[15px] outline-none last:border-0"
                 >
                   {link.label}
-                  <span aria-hidden="true" className="text-muted-foreground">→</span>
                 </a>
               </li>
             ))}
