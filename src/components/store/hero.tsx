@@ -52,7 +52,7 @@ function DetailPurchase({ item }: { item: RailGarment }) {
   };
 
   return (
-    <div className="sticky bottom-0 z-10 -mx-6 mt-1 border-t border-border bg-background/95 px-6 pb-[max(1rem,env(safe-area-inset-bottom))] pt-4 backdrop-blur-md md:static md:mx-0 md:mt-2 md:bg-transparent md:px-0 md:pb-0 md:pt-5 md:backdrop-blur-none">
+    <div className="sticky bottom-[-1.5rem] z-10 -mx-6 mt-1 border-t border-border bg-background/95 px-6 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-4 backdrop-blur-md md:static md:mx-0 md:mt-2 md:bg-transparent md:px-0 md:pb-0 md:pt-5 md:backdrop-blur-none">
       <div className="flex items-center justify-between gap-3">
         <div className="text-left">
           <p className="text-lg font-medium tabular-nums tracking-tight">{formatPrice(product.price)}</p>

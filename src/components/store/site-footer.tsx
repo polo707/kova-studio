@@ -66,7 +66,7 @@ export function SiteFooter() {
         <p
           aria-label="KOVA STUDIO"
           data-reveal="letters"
-          className="-mb-[0.18em] flex select-none justify-between overflow-hidden whitespace-nowrap text-[length:min(12.6vw,186px)] font-semibold leading-[1] tracking-[-0.04em] text-foreground"
+          className="flex select-none justify-between overflow-hidden whitespace-nowrap pb-2 text-[length:min(12.6vw,186px)] font-semibold leading-[0.9] tracking-[-0.04em] text-foreground"
         >
           {WORDMARK.map((letter, i) => (
             <span key={i} aria-hidden="true" style={delay(i, 45)} className="inline-block">
